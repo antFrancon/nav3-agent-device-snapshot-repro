@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Framework theme; Compose owns all UI. No AppCompat — a bare ComponentActivity host
+         is enough to reproduce (the bug is independent of the Activity type). -->
+    <style name="Theme.Nav3Repro" parent="@android:style/Theme.Material.Light.NoActionBar" />
+</resources>
